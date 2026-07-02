@@ -34,6 +34,15 @@ As a beginner, this project represents my first successful step into the world o
 
 ---
 
+## 🚀 How to Run Locally
+
+### 1. Clone and Enter the Repository
+
+```bash
+git clone [https://github.com/amirsohail100/Student-Success-Prediction-Using-Machine-Learning.git](https://github.com/amirsohail100/Student-Success-Prediction-Using-Machine-Learning.git)
+cd Student-Success-Prediction-Using-Machine-Learning
+```
+
 _Created with ❤️ by Amir Sohail_
 
 My very first Machine Learning project! This classification model uses features like study hours, attendance, and past exam scores to predict whether a student will pass or fail. Built entirely using Python, Pandas, and Scikit-Learn to practice foundational data science skills.
